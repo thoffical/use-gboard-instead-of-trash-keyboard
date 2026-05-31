@@ -1,0 +1,16 @@
+<addon 
+    id="plugin.input.gboard" 
+    name="Use Gboard/System Keyboard" 
+    version="1.0.0" 
+    provider-name="thoffical"
+    type="xbmc.python.plugin"
+    >
+    <requires>
+        <import addon="xbmc.python" version="3.0.0"/>
+    </requires>
+    <extension point="xbmc.python.plugin" library="default.py"/>
+    <extension point="xbmc.addon.metadata">
+        <summary lang="en">Input using your Android system keyboard (e.g. Gboard) instead of Kodi’s on-screen keyboard.</summary>
+        <platform>android</platform>
+    </extension>
+</addon>
